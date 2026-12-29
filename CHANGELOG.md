@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.44.1](https://github.com/cooklang/cookcli/compare/v0.44.0...v0.44.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* **server:** stricter path, search and startup checks ([f858979](https://github.com/cooklang/cookcli/commit/f858979fee3b9f231f18fd3187406b49826930d5))
+
 ## [0.44.0](https://github.com/cooklang/cookcli/compare/v0.43.1...v0.44.0) (2026-12-28)
 
 
